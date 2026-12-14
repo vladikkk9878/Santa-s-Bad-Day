@@ -1,76 +1,39 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(Rigidbody2D))]
-[RequireComponent(typeof(Animator))]
-[RequireComponent(typeof(SpriteRenderer))]
 public class SantaMovement : MonoBehaviour
 {
-    [Header("Настройки движения")]
-    public float moveSpeed = 5f;
-    public float jumpForce = 7f;
-
-    [Header("Проверка земли")]
-    public Transform groundCheck;
-    public float checkRadius = 0.2f;
-    public LayerMask groundLayer;
+    [SerializeField] public float moveSpeed = 10f;
+    [SerializeField] public float jumpForce = 8f;
+    [SerializeField] public Transform groundCheck;
+    [SerializeField] public LayerMask groundLayer;
 
     private Rigidbody2D rb;
-    private Animator anim;
     private SpriteRenderer spriteRenderer;
 
-    private float moveInput;
-    private bool isGrounded;
-
-    private void Awake()
+    void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        anim = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-
         rb.freezeRotation = true;
     }
 
-    private void Update()
+    void Update()
     {
+        var kb = Keyboard.current;
+        if (kb == null) return;
 
-        moveInput = Input.GetAxisRaw("Horizontal");
+        float move = (kb.dKey.isPressed || kb.rightArrowKey.isPressed ? 1 : 0)
+                   - (kb.aKey.isPressed || kb.leftArrowKey.isPressed ? 1 : 0);
 
-        if (moveInput > 0)
-        {
-            spriteRenderer.flipX = false; 
-        }
-        else if (moveInput < 0)
-        {
-            spriteRenderer.flipX = true;
-        }
+        if (move != 0) spriteRenderer.flipX = move < 0;
 
-        if (groundCheck != null)
-        {
-            isGrounded = Physics2D.OverlapCircle(groundCheck.position, checkRadius, groundLayer);
-        }
+        rb.linearVelocity = new Vector2(move * moveSpeed, rb.linearVelocity.y);
 
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        bool isGrounded = Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
+        if (kb.spaceKey.wasPressedThisFrame && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            anim.SetTrigger("Jump");
-        }
-
-        anim.SetFloat("Speed", Mathf.Abs(moveInput));
-        anim.SetBool("IsGrounded", isGrounded);
-    }
-
-    private void FixedUpdate()
-    {
-        // Двигаем персонажа по горизонтали
-        rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
-    }
-
-    private void OnDrawGizmosSelected()
-    {
-        if (groundCheck != null)
-        {
-            Gizmos.color = Color.green;
-            Gizmos.DrawWireSphere(groundCheck.position, checkRadius);
         }
     }
 }
