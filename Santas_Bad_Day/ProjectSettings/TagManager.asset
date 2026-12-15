@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Gift
+  - Ground
   layers:
   - Default
   - TransparentFX

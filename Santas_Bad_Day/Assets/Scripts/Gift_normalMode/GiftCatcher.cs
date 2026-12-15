@@ -4,7 +4,7 @@ using TMPro;
 public class PlayerCatcher : MonoBehaviour
 {
     [SerializeField] private TMP_Text scoreText;
-    private int score = 0;
+    public int score = 0;
 
     private void Start()
     {
