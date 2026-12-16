@@ -15,10 +15,15 @@ public class PlayerCatcher : MonoBehaviour
     {
         if (other.TryGetComponent(out Gift gift))
         {
-            score += gift.Points;
-            UpdateScoreUI();
+            AddScore(gift.Points);
             Destroy(other.gameObject);
         }
+    }
+
+    public void AddScore(int amount)
+    {
+        score = Mathf.Max(0, score + amount);
+        UpdateScoreUI();
     }
 
     private void UpdateScoreUI()

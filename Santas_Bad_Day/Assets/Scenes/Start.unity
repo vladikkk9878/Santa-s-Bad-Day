@@ -3048,7 +3048,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Complite the Normal mode for this
+  m_text: Complete the Normal mode for this
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8fb3d9d38f686484bb1f94a36074f4f7, type: 2}
   m_sharedMaterial: {fileID: 7882331194407777895, guid: 8fb3d9d38f686484bb1f94a36074f4f7, type: 2}

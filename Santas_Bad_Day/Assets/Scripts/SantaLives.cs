@@ -10,6 +10,7 @@ public class SantaLives : MonoBehaviour
     private int currentLives;
 
     public bool IsInvulnerable => playerBlink != null && playerBlink.IsBlinking;
+    private bool CanUseLives => GlitchModeManager.Instance != null && GlitchModeManager.Instance.IsGlitchModeActive;
 
     private void Awake()
     {
@@ -18,16 +19,43 @@ public class SantaLives : MonoBehaviour
             playerBlink = GetComponent<PlayerBlink>();
         }
         currentLives = maxLives;
+
+        if (livesText != null)
+        {
+            livesText.gameObject.SetActive(false);
+        }
     }
 
     private void Start()
     {
+        if (GlitchModeManager.Instance != null)
+        {
+            GlitchModeManager.Instance.OnGlitchModeActivated += EnableLivesSystem;
+        }
+        UpdateLivesUI();
+    }
+
+    private void OnDestroy()
+    {
+        if (GlitchModeManager.Instance != null)
+        {
+            GlitchModeManager.Instance.OnGlitchModeActivated -= EnableLivesSystem;
+        }
+    }
+
+    private void EnableLivesSystem()
+    {
+        currentLives = maxLives;
+        if (livesText != null)
+        {
+            livesText.gameObject.SetActive(true);
+        }
         UpdateLivesUI();
     }
 
     public void LoseLife(int amount = 1)
     {
-        if (IsInvulnerable || currentLives <= 0) return;
+        if (!CanUseLives || IsInvulnerable || currentLives <= 0) return;
 
         currentLives = Mathf.Max(0, currentLives - amount);
         UpdateLivesUI();
