@@ -5,9 +5,9 @@ using UnityEngine.SceneManagement;
 public class GiftSpawner : MonoBehaviour
 {
     [Header("3 префаба подарков")]
-    [SerializeField] private GameObject commonGiftPrefab; // Обычный подарок (например, красно-жёлтый)
-    [SerializeField] private GameObject rareGiftPrefab;   // Редкий подарок (например, зелёно-красный)
-    [SerializeField] private GameObject goldenGiftPrefab; // Золотой подарок (бело-золотой)
+    [SerializeField] private GameObject commonGiftPrefab;
+    [SerializeField] private GameObject rareGiftPrefab;
+    [SerializeField] private GameObject goldenGiftPrefab;
 
     [Header("Настройки спавна и шансов")]
     [SerializeField] private float spawnInterval = 1.2f;
@@ -39,7 +39,7 @@ public class GiftSpawner : MonoBehaviour
         else
         {
             canSpawn = true;
-            SpawnGift();
+            timer = spawnInterval;
         }
     }
 
@@ -66,7 +66,6 @@ public class GiftSpawner : MonoBehaviour
     {
         if (cam == null) return;
 
-        // Определяем, какой из 3 подарков выпадет сейчас
         float roll = Random.Range(0f, 100f);
         GameObject selectedPrefab;
         GiftRarity rarity;
