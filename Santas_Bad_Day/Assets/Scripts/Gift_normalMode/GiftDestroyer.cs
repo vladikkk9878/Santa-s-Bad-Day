@@ -30,12 +30,11 @@ public class GiftDestroyer : MonoBehaviour
                 {
                     santaLives.LoseLife(1);
                 }
-            }
-            else
-            {
+
                 if (playerCatcher != null)
                 {
-                    playerCatcher.AddScore(-gift.Points);
+                    int penalty = Mathf.RoundToInt(gift.Points * 0.5f);
+                    playerCatcher.AddScore(-penalty);
                 }
             }
 
