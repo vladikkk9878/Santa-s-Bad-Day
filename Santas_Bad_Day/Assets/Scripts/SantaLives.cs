@@ -1,11 +1,12 @@
 using UnityEngine;
-using TMPro;
+using UnityEngine.UI;
 
 public class SantaLives : MonoBehaviour
 {
     [SerializeField] private int maxLives = 3;
-    [SerializeField] private TMP_Text livesText;
+    [SerializeField] private Image[] heartImages;
     [SerializeField] private PlayerBlink playerBlink;
+    [SerializeField] private PlayerCatcher playerCatcher;
 
     private int currentLives;
 
@@ -18,12 +19,14 @@ public class SantaLives : MonoBehaviour
         {
             playerBlink = GetComponent<PlayerBlink>();
         }
-        currentLives = maxLives;
 
-        if (livesText != null)
+        if (playerCatcher == null)
         {
-            livesText.gameObject.SetActive(false);
+            playerCatcher = FindFirstObjectByType<PlayerCatcher>();
         }
+
+        currentLives = maxLives;
+        SetHeartsVisible(false);
     }
 
     private void Start()
@@ -31,6 +34,11 @@ public class SantaLives : MonoBehaviour
         if (GlitchModeManager.Instance != null)
         {
             GlitchModeManager.Instance.OnGlitchModeActivated += EnableLivesSystem;
+
+            if (GlitchModeManager.Instance.IsGlitchModeActive)
+            {
+                EnableLivesSystem();
+            }
         }
         UpdateLivesUI();
     }
@@ -46,10 +54,7 @@ public class SantaLives : MonoBehaviour
     private void EnableLivesSystem()
     {
         currentLives = maxLives;
-        if (livesText != null)
-        {
-            livesText.gameObject.SetActive(true);
-        }
+        SetHeartsVisible(true);
         UpdateLivesUI();
     }
 
@@ -60,17 +65,44 @@ public class SantaLives : MonoBehaviour
         currentLives = Mathf.Max(0, currentLives - amount);
         UpdateLivesUI();
 
+        if (currentLives <= 0)
+        {
+            if (playerCatcher != null)
+            {
+                playerCatcher.TriggerGameOver();
+            }
+            return;
+        }
+
         if (playerBlink != null)
         {
             playerBlink.TriggerBlink();
         }
     }
 
+    private void SetHeartsVisible(bool visible)
+    {
+        if (heartImages == null) return;
+
+        for (int i = 0; i < heartImages.Length; i++)
+        {
+            if (heartImages[i] != null)
+            {
+                heartImages[i].gameObject.SetActive(visible);
+            }
+        }
+    }
+
     private void UpdateLivesUI()
     {
-        if (livesText != null)
+        if (heartImages == null) return;
+
+        for (int i = 0; i < heartImages.Length; i++)
         {
-            livesText.text = $"Жизни: {currentLives}";
+            if (heartImages[i] != null)
+            {
+                heartImages[i].enabled = i < currentLives;
+            }
         }
     }
 }

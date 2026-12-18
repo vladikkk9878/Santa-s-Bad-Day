@@ -732,7 +732,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24c7c6eceaf03474a99181030f08fdef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneFader
-  fadeImage: {fileID: 0}
+  fadeImage: {fileID: 1338786520}
   fadeDuration: 0.5
 --- !u!1 &619394800
 GameObject:
@@ -1755,16 +1755,16 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1711215819}
-        m_TargetAssemblyTypeName: SceneFader, Assembly-CSharp
-        m_MethodName: FadeToScene
-        m_Mode: 5
+      - m_Target: {fileID: 1484158205}
+        m_TargetAssemblyTypeName: GlitchModeMenu, Assembly-CSharp
+        m_MethodName: StartNormalMode
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: Main
+          m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1079402896
@@ -1976,8 +1976,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000013352, y: -31}
-  m_SizeDelta: {x: 1920, y: 1188.7847}
+  m_AnchoredPosition: {x: -1.4292, y: -25}
+  m_SizeDelta: {x: 1917.1416, y: 1198.2136}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1130578004
 MonoBehaviour:
@@ -1999,7 +1999,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7569455719889422245, guid: bdb7ba097f5fc5446b60a29a020064fa, type: 3}
+  m_Sprite: {fileID: 2469976034785419895, guid: f8aa35fa01437ab4a9ac6d95f4037ca1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2393,7 +2393,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1338786520
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2533,7 +2533,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1366528299}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1484158205}
+        m_TargetAssemblyTypeName: GlitchModeMenu, Assembly-CSharp
+        m_MethodName: StartGlitchMode
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1366528299
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2583,6 +2595,7 @@ GameObject:
   - component: {fileID: 1484158202}
   - component: {fileID: 1484158204}
   - component: {fileID: 1484158203}
+  - component: {fileID: 1484158205}
   m_Layer: 5
   m_Name: ChoiseMode_panel
   m_TagString: Untagged
@@ -2652,6 +2665,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1484158201}
   m_CullTransparentMesh: 1
+--- !u!114 &1484158205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1484158201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 161105abaf4a71c468e031d59a9f8ec9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlitchModeMenu
+  lockObjects:
+  - {fileID: 237439981}
+  gameSceneName: Main
 --- !u!1 &1695917999
 GameObject:
   m_ObjectHideFlags: 0

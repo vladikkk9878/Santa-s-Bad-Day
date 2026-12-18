@@ -1,0 +1,402 @@
+fileFormatVersion: 2
+guid: 1b3613d2fc759df4a9fe5883d41b2b53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2841035538210000802
+    second: exsplosionBomb-edited-free (carve.photos)_0
+  - first:
+      213: -7612230649660730423
+    second: exsplosionBomb-edited-free (carve.photos)_1
+  - first:
+      213: -511881646188931378
+    second: exsplosionBomb-edited-free (carve.photos)_2
+  - first:
+      213: -6149048899634735729
+    second: exsplosionBomb-edited-free (carve.photos)_3
+  - first:
+      213: 7727412924396762082
+    second: exsplosionBomb-edited-free (carve.photos)_4
+  - first:
+      213: 8458391224721043773
+    second: exsplosionBomb-edited-free (carve.photos)_5
+  - first:
+      213: 2581937773013925057
+    second: exsplosionBomb-edited-free (carve.photos)_6
+  - first:
+      213: 2926271903657589224
+    second: exsplosionBomb-edited-free (carve.photos)_7
+  - first:
+      213: 3889835821771122898
+    second: exsplosionBomb-edited-free (carve.photos)_8
+  - first:
+      213: 6484661007224758742
+    second: exsplosionBomb-edited-free (carve.photos)_9
+  - first:
+      213: -795675568066190591
+    second: exsplosionBomb-edited-free (carve.photos)_10
+  - first:
+      213: -8525227604432471661
+    second: exsplosionBomb-edited-free (carve.photos)_11
+  - first:
+      213: 6656644243397061328
+    second: exsplosionBomb-edited-free (carve.photos)_12
+  - first:
+      213: 6178534893328202007
+    second: exsplosionBomb-edited-free (carve.photos)_13
+  - first:
+      213: 2250521068300634296
+    second: exsplosionBomb-edited-free (carve.photos)_14
+  - first:
+      213: -3497516784673270956
+    second: exsplosionBomb-edited-free (carve.photos)_15
+  - first:
+      213: -8624564276198350137
+    second: exsplosionBomb-edited-free (carve.photos)_16
+  - first:
+      213: -7470614181310741523
+    second: exsplosionBomb-edited-free (carve.photos)_17
+  - first:
+      213: -5386017214635929024
+    second: exsplosionBomb-edited-free (carve.photos)_18
+  - first:
+      213: 3078526585689024329
+    second: exsplosionBomb-edited-free (carve.photos)_19
+  - first:
+      213: 3795564605965326989
+    second: exsplosionBomb-edited-free (carve.photos)_20
+  - first:
+      213: -5808471488213545583
+    second: exsplosionBomb-edited-free (carve.photos)_21
+  - first:
+      213: 7062217187362590352
+    second: exsplosionBomb-edited-free (carve.photos)_22
+  - first:
+      213: 1108559157011726822
+    second: exsplosionBomb-edited-free (carve.photos)_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 280
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e507bbefa3d9298d0800000000000000
+      internalID: -2841035538210000802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 276
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c391a23e8ceb5690800000000000000
+      internalID: -7612230649660730423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 280
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6ddd7da5e65e8f0800000000000000
+      internalID: -511881646188931378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_3
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 279
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85d3c6da903aaaa0800000000000000
+      internalID: -6149048899634735729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_5
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 276
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3177c0210e326570800000000000000
+      internalID: 8458391224721043773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_6
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 272
+        width: 68
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc78a099b2e4d320800000000000000
+      internalID: 2581937773013925057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_23
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 135
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1c03e0ea4626f00800000000000000
+      internalID: 1108559157011726822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exsplosionBomb-edited-free (carve.photos)_7
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 279
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86efd8cf87a822c45b5b8394c717839b
+      internalID: 2926271903657589224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8c181a2a1fe69814ea738a74ea81a91e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      exsplosionBomb-edited-free (carve.photos)_0: -2841035538210000802
+      exsplosionBomb-edited-free (carve.photos)_1: -7612230649660730423
+      exsplosionBomb-edited-free (carve.photos)_10: -795675568066190591
+      exsplosionBomb-edited-free (carve.photos)_11: -8525227604432471661
+      exsplosionBomb-edited-free (carve.photos)_12: 6656644243397061328
+      exsplosionBomb-edited-free (carve.photos)_13: 6178534893328202007
+      exsplosionBomb-edited-free (carve.photos)_14: 2250521068300634296
+      exsplosionBomb-edited-free (carve.photos)_15: -3497516784673270956
+      exsplosionBomb-edited-free (carve.photos)_16: -8624564276198350137
+      exsplosionBomb-edited-free (carve.photos)_17: -7470614181310741523
+      exsplosionBomb-edited-free (carve.photos)_18: -5386017214635929024
+      exsplosionBomb-edited-free (carve.photos)_19: 3078526585689024329
+      exsplosionBomb-edited-free (carve.photos)_2: -511881646188931378
+      exsplosionBomb-edited-free (carve.photos)_20: 3795564605965326989
+      exsplosionBomb-edited-free (carve.photos)_21: -5808471488213545583
+      exsplosionBomb-edited-free (carve.photos)_22: 7062217187362590352
+      exsplosionBomb-edited-free (carve.photos)_23: 1108559157011726822
+      exsplosionBomb-edited-free (carve.photos)_3: -6149048899634735729
+      exsplosionBomb-edited-free (carve.photos)_4: 7727412924396762082
+      exsplosionBomb-edited-free (carve.photos)_5: 8458391224721043773
+      exsplosionBomb-edited-free (carve.photos)_6: 2581937773013925057
+      exsplosionBomb-edited-free (carve.photos)_7: 2926271903657589224
+      exsplosionBomb-edited-free (carve.photos)_8: 3889835821771122898
+      exsplosionBomb-edited-free (carve.photos)_9: 6484661007224758742
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

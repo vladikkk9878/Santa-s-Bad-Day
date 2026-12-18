@@ -22,20 +22,15 @@ public class GiftDestroyer : MonoBehaviour
     {
         if (other.TryGetComponent(out Gift gift))
         {
-            bool isGlitchActive = GlitchModeManager.Instance != null && GlitchModeManager.Instance.IsGlitchModeActive;
-
-            if (isGlitchActive)
+            if (playerCatcher != null)
             {
-                if (santaLives != null)
-                {
-                    santaLives.LoseLife(1);
-                }
+                playerCatcher.AddScore(-gift.Points);
+            }
 
-                if (playerCatcher != null)
-                {
-                    int penalty = Mathf.RoundToInt(gift.Points * 0.5f);
-                    playerCatcher.AddScore(-penalty);
-                }
+            bool isGlitchActive = GlitchModeManager.Instance != null && GlitchModeManager.Instance.IsGlitchModeActive;
+            if (isGlitchActive && santaLives != null)
+            {
+                santaLives.LoseLife(1);
             }
 
             Destroy(other.gameObject);
